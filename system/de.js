@@ -112,5 +112,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Taishin International Bank",
         "bin_warning_bank_TBB": "Taiwan Business Bank",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Hinweis: Karten von {BANK} werden derzeit nicht akzeptiert."
+        "bin_warning_note_JP": "Hinweis: Karten von {BANK} werden derzeit nicht akzeptiert.",
+        "invalid_street_pl": "Geben Sie die Straße und die Hausnummer ein.",
+        "invalid_house_number_pl": "Bitte geben Sie die Hausnummer an.",
+        "invalid_zip_pl": "Geben Sie eine Postleitzahl im Format 00-000 ein.",
+        "invalid_city_pl": "Geben Sie den Ort oder die Stadt ein."
 }

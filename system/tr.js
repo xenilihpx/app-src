@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "Sokak adını ve ev numarasını girin.",
         "invalid_house_number_at": "Lütfen ev numarasını ekleyin.",
         "invalid_zip_at": "4 haneli bir posta kodu girin.",
-        "invalid_city_at": "Kasabayı veya şehri girin."
+        "invalid_city_at": "Kasabayı veya şehri girin.",
+        "invalid_street_pl": "Sokak adını ve ev numarasını girin.",
+        "invalid_house_number_pl": "Lütfen ev numarasını ekleyin.",
+        "invalid_zip_pl": "Posta kodunu 00-000 biçiminde girin.",
+        "invalid_city_pl": "Kasabayı veya şehri girin."
 }

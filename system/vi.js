@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "Hãy nhập tên đường và số nhà.",
         "invalid_house_number_at": "Vui lòng ghi thêm số nhà.",
         "invalid_zip_at": "Hãy nhập mã bưu chính gồm 4 chữ số.",
-        "invalid_city_at": "Hãy nhập tên thị trấn hoặc thành phố."
+        "invalid_city_at": "Hãy nhập tên thị trấn hoặc thành phố.",
+        "invalid_street_pl": "Hãy nhập tên đường và số nhà.",
+        "invalid_house_number_pl": "Vui lòng ghi thêm số nhà.",
+        "invalid_zip_pl": "Hãy nhập mã bưu chính theo định dạng 00-000.",
+        "invalid_city_pl": "Hãy nhập tên thị trấn hoặc thành phố."
 }

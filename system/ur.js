@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "گلی اور گھر کا نمبر درج کریں۔",
         "invalid_house_number_at": "براہ کرم گھر کا نمبر شامل کریں۔",
         "invalid_zip_at": "چار ہندسوں پر مشتمل ڈاک کوڈ درج کریں۔",
-        "invalid_city_at": "قصبے یا شہر میں داخل ہوں۔"
+        "invalid_city_at": "قصبے یا شہر میں داخل ہوں۔",
+        "invalid_street_pl": "گلی اور گھر کا نمبر درج کریں۔",
+        "invalid_house_number_pl": "براہ کرم گھر کا نمبر شامل کریں۔",
+        "invalid_zip_pl": "ڈاک کوڈ 00-000 کے فارمیٹ میں درج کریں۔",
+        "invalid_city_pl": "قصبے یا شہر میں داخل ہوں۔"
 }

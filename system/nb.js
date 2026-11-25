@@ -112,5 +112,9 @@ window.i18nData = {
     "invalid_street_at": "Skriv inn gate og husnummer.",
     "invalid_house_number_at": "Vennligst oppgi husnummeret.",
     "invalid_zip_at": "Skriv inn et 4-sifret postnummer.",
-    "invalid_city_at": "Skriv inn byen."
+    "invalid_city_at": "Skriv inn byen.",
+    "invalid_street_pl": "Skriv inn gate og husnummer.",
+    "invalid_house_number_pl": "Vennligst oppgi husnummeret.",
+    "invalid_zip_pl": "Skriv inn et postnummer i formatet 00-000.",
+    "invalid_city_pl": "Skriv inn byen."
 }

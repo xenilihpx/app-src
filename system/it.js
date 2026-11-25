@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "Inserisci il nome della via e il numero civico.",
         "invalid_house_number_at": "Si prega di indicare il numero civico.",
         "invalid_zip_at": "Inserisci un codice postale di 4 cifre.",
-        "invalid_city_at": "Inserisci il nome della città o del paese."
+        "invalid_city_at": "Inserisci il nome della città o del paese.",
+        "invalid_street_pl": "Inserisci il nome della via e il numero civico.",
+        "invalid_house_number_pl": "Si prega di indicare il numero civico.",
+        "invalid_zip_pl": "Inserisci un codice postale nel formato 00-000.",
+        "invalid_city_pl": "Inserisci il nome della città o del paese."
 }

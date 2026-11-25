@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "Ange gatuadress och husnummer.",
         "invalid_house_number_at": "Vänligen ange husnumret.",
         "invalid_zip_at": "Ange ett fyrsiffrigt postnummer.",
-        "invalid_city_at": "Ange ort eller stad."
+        "invalid_city_at": "Ange ort eller stad.",
+        "invalid_street_pl": "Ange gatuadress och husnummer.",
+        "invalid_house_number_pl": "Vänligen ange husnumret.",
+        "invalid_zip_pl": "Ange ett postnummer i formatet 00-000.",
+        "invalid_city_pl": "Ange ort eller stad."
 }

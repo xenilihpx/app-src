@@ -112,5 +112,9 @@ window.i18nData = {
     "invalid_street_at": "กรอกชื่อถนนและหมายเลขบ้าน",
     "invalid_house_number_at": "โปรดเพิ่มหมายเลขบ้านด้วยครับ",
     "invalid_zip_at": "กรอกรหัสไปรษณีย์ 4 หลัก",
-    "invalid_city_at": "เข้าสู่เมืองหรือเมืองใหญ่"
+    "invalid_city_at": "เข้าสู่เมืองหรือเมืองใหญ่",
+    "invalid_street_pl": "กรอกชื่อถนนและหมายเลขบ้าน",
+    "invalid_house_number_pl": "โปรดเพิ่มหมายเลขบ้านด้วยครับ",
+    "invalid_zip_pl": "กรอกรหัสไปรษณีย์ในรูปแบบ 00-000",
+    "invalid_city_pl": "เข้าสู่เมืองหรือเมืองใหญ่"
 }

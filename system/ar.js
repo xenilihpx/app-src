@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "أدخل اسم الشارع ورقم المنزل.",
         "invalid_house_number_at": "يرجى إضافة رقم المنزل.",
         "invalid_zip_at": "أدخل رمزًا بريديًّا مكونًا من 4 أرقام.",
-        "invalid_city_at": "أدخل اسم البلدة أو المدينة."
+        "invalid_city_at": "أدخل اسم البلدة أو المدينة.",
+        "invalid_street_pl": "أدخل اسم الشارع ورقم المنزل.",
+        "invalid_house_number_pl": "يرجى إضافة رقم المنزل.",
+        "invalid_zip_pl": "أدخل الرمز البريدي بالصيغة 00-000.",
+        "invalid_city_pl": "أدخل اسم البلدة أو المدينة."
 }

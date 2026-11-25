@@ -112,5 +112,9 @@ window.i18nData = {
     "invalid_street_at": "Introduce la calle y el número de la vivienda.",
     "invalid_house_number_at": "Por favor, añade el número de la casa.",
     "invalid_zip_at": "Introduce un código postal de 4 dígitos.",
-    "invalid_city_at": "Introduce el nombre del pueblo o la ciudad."
+    "invalid_city_at": "Introduce el nombre del pueblo o la ciudad.",
+    "invalid_street_pl": "Introduce la calle y el número de la vivienda.",
+    "invalid_house_number_pl": "Por favor, añade el número de la casa.",
+    "invalid_zip_pl": "Introduce un código postal con el formato 00-000.",
+    "invalid_city_pl": "Introduce el nombre del pueblo o la ciudad."
 };

@@ -112,5 +112,9 @@ window.i18nData = {
     "invalid_street_at": "거리명과 집 번호를 입력하세요.",
     "invalid_house_number_at": "집 번호를 기재해 주세요.",
     "invalid_zip_at": "4자리 우편번호를 입력하세요.",
-    "invalid_city_at": "마을이나 도시 이름을 입력하세요."
+    "invalid_city_at": "마을이나 도시 이름을 입력하세요.",
+    "invalid_street_pl": "거리명과 집 번호를 입력하세요.",
+    "invalid_house_number_pl": "집 번호를 기재해 주세요.",
+    "invalid_zip_pl": "우편번호를 00-000 형식으로 입력하세요.",
+    "invalid_city_pl": "마을이나 도시 이름을 입력하세요."
 };

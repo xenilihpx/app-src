@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "Wpisz nazwę ulicy i numer domu.",
         "invalid_house_number_at": "Proszę podać numer domu.",
         "invalid_zip_at": "Wprowadź 4-cyfrowy kod pocztowy.",
-        "invalid_city_at": "Wpisz nazwę miejscowości lub miasta."
+        "invalid_city_at": "Wpisz nazwę miejscowości lub miasta.",
+        "invalid_street_pl": "Podaj ulicę i numer domu.",
+        "invalid_house_number_pl": "Dodaj numer domu.",
+        "invalid_zip_pl": "Podaj kod pocztowy w formacie 00-000.",
+        "invalid_city_pl": "Podaj miejscowość."
 }

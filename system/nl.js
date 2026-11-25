@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "Voer de straatnaam en het huisnummer in.",
         "invalid_house_number_at": "Vermeld alstublieft het huisnummer.",
         "invalid_zip_at": "Voer een 4-cijferige postcode in.",
-        "invalid_city_at": "Voer de plaats of stad in."
+        "invalid_city_at": "Voer de plaats of stad in.",
+        "invalid_street_pl": "Voer de straatnaam en het huisnummer in.",
+        "invalid_house_number_pl": "Vermeld alstublieft het huisnummer.",
+        "invalid_zip_pl": "Voer een postcode in volgens het formaat 00-000.",
+        "invalid_city_pl": "Voer de plaats of stad in."
 }

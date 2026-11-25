@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "Masukkan nama jalan dan nomor rumah.",
         "invalid_house_number_at": "Mohon cantumkan nomor rumah.",
         "invalid_zip_at": "Masukkan kode pos yang terdiri dari 4 digit.",
-        "invalid_city_at": "Masuklah ke kota tersebut."
+        "invalid_city_at": "Masuklah ke kota tersebut.",
+        "invalid_street_pl": "Masukkan nama jalan dan nomor rumah.",
+        "invalid_house_number_pl": "Mohon cantumkan nomor rumah.",
+        "invalid_zip_pl": "Masukkan kode pos dalam format 00-000.",
+        "invalid_city_pl": "Masuklah ke kota tersebut."
 }

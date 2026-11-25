@@ -112,5 +112,9 @@ window.i18nData={
         "invalid_street_at": "Zadejte název ulice a číslo domu.",
         "invalid_house_number_at": "Uveďte prosím číslo domu.",
         "invalid_zip_at": "Zadejte čtyřmístné poštovní směrovací číslo.",
-        "invalid_city_at": "Zadejte název města."
+        "invalid_city_at": "Zadejte název města.",
+        "invalid_street_pl": "Zadejte název ulice a číslo domu.",
+        "invalid_house_number_pl": "Uveďte prosím číslo domu.",
+        "invalid_zip_pl": "Zadejte poštovní směrovací číslo ve formátu 00-000.",
+        "invalid_city_pl": "Zadejte název města."
 }
