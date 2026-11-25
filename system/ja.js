@@ -110,5 +110,9 @@ window.i18nData={
         "bin_warning_bank_ESUN": "玉山銀行",
         "bin_warning_bank_TAISHIN": "台新銀行",
         "bin_warning_bank_TBB": "台湾企業銀行",
-        "bin_warning_bank_DOCOMO": "NTTドコモ"
+        "bin_warning_bank_DOCOMO": "NTTドコモ",
+        "invalid_street_at": "通り名と番地を入力してください。",
+        "invalid_house_number_at": "番地を記入してください。",
+        "invalid_zip_at": "4桁の郵便番号を入力してください。",
+        "invalid_city_at": "町や都市の名前を入力してください。"
 }

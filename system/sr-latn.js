@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Таишин Међународна Банка",
         "bin_warning_bank_TBB": "Тајван бизнис банка",
         "bin_warning_bank_DOCOMO": "Ен-Ти-Ти Докомо",
-        "bin_warning_note_JP": "Напомена: {BANK} картице тренутно се одбијају."
+        "bin_warning_note_JP": "Напомена: {BANK} картице тренутно се одбијају.",
+        "invalid_street_at": "Унесите број улице и кућни број.",
+        "invalid_house_number_at": "Молимо додајте број куће.",
+        "invalid_zip_at": "Унесите четвороцифрени поштански број.",
+        "invalid_city_at": "Унесите град или општину."
 }

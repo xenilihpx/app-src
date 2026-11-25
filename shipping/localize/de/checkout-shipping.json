@@ -602,5 +602,15 @@
     "p_town_city_ch": "z. B. Z\u00fcrich",
     "manual_link_ch": "Adresse nicht gefunden? Manuell eingeben",
     "p_zip_autofill_ch": "Automatisch",
-    "p_town_city_autofill_ch": "Automatisch"
+    "p_town_city_autofill_ch": "Automatisch",
+    "street_house_no_at": "Stra\u00dfe und Hausnummer",
+    "p_street_house_no_at": "z. B. Mariahilfer Stra\u00dfe 12",
+    "house_number_hint_at": "Bitte Hausnummer erg\u00e4nzen. z. B. Mariahilfer Stra\u00dfe 12",
+    "unit_at": "Stiege \/ Stock \/ T\u00fcr",
+    "optional_at": "(optional)",
+    "p_unit_at": "z. B. Stiege 2, 3. Stock, T\u00fcr 14",
+    "postal_code_at": "PLZ",
+    "p_postal_code_at": "z. B. 1070",
+    "town_city_at": "Ort",
+    "p_town_city_at": "z. B. Wien"
 }

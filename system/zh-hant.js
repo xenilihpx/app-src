@@ -106,5 +106,11 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "台新銀行",
         "bin_warning_bank_TBB": "臺灣企銀",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "注意：目前 {BANK} 的卡片無法使用。"
+        "bin_warning_note_JP": "注意：目前 {BANK} 的卡片無法使用。",
+        "invalid_cpf": "請輸入有效的 CPF 號碼。",
+        "cpf": "CPF（個人納稅人登記系統）：",
+        "invalid_street_at": "請輸入街道名稱及門牌號碼。",
+        "invalid_house_number_at": "請填寫門牌號碼。",
+        "invalid_zip_at": "請輸入 4 位數的郵遞區號。",
+        "invalid_city_at": "請輸入城鎮或城市名稱。"
 }

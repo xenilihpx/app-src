@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Bank Internasional Taishin",
         "bin_warning_bank_TBB": "Taiwan Business Bank",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Catatan: Kartu {BANK} saat ini ditolak."
+        "bin_warning_note_JP": "Catatan: Kartu {BANK} saat ini ditolak.",
+        "invalid_street_at": "Masukkan nama jalan dan nomor rumah.",
+        "invalid_house_number_at": "Mohon cantumkan nomor rumah.",
+        "invalid_zip_at": "Masukkan kode pos yang terdiri dari 4 digit.",
+        "invalid_city_at": "Masuklah ke kota tersebut."
 }

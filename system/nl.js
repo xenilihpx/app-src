@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Taishin International Bank",
         "bin_warning_bank_TBB": "Taiwan Business Bank",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Opmerking: {BANK}-kaarten worden momenteel geweigerd."
+        "bin_warning_note_JP": "Opmerking: {BANK}-kaarten worden momenteel geweigerd.",
+        "invalid_street_at": "Voer de straatnaam en het huisnummer in.",
+        "invalid_house_number_at": "Vermeld alstublieft het huisnummer.",
+        "invalid_zip_at": "Voer een 4-cijferige postcode in.",
+        "invalid_city_at": "Voer de plaats of stad in."
 }

@@ -108,5 +108,9 @@ window.i18nData = {
     "bin_warning_bank_TAISHIN": "Banque internationale Taishin",
     "bin_warning_bank_TBB": "Taiwan Business Bank",
     "bin_warning_bank_DOCOMO": "NTT Docomo",
-    "bin_warning_note_JP": "Remarque : les cartes {BANK} sont actuellement refusées."
+    "bin_warning_note_JP": "Remarque : les cartes {BANK} sont actuellement refusées.",
+    "invalid_street_at": "Indiquez le nom de la rue et le numéro de la maison.",
+    "invalid_house_number_at": "Veuillez indiquer le numéro de la maison.",
+    "invalid_zip_at": "Saisissez un code postal à 4 chiffres.",
+    "invalid_city_at": "Indiquez le nom de la ville."
 };

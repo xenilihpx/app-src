@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Ngân hàng Quốc tế Taishin",
         "bin_warning_bank_TBB": "Ngân hàng Doanh nghiệp Đài Loan",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Lưu ý: Hiện tại, các thẻ của {BANK} đang bị từ chối thanh toán."
+        "bin_warning_note_JP": "Lưu ý: Hiện tại, các thẻ của {BANK} đang bị từ chối thanh toán.",
+        "invalid_street_at": "Hãy nhập tên đường và số nhà.",
+        "invalid_house_number_at": "Vui lòng ghi thêm số nhà.",
+        "invalid_zip_at": "Hãy nhập mã bưu chính gồm 4 chữ số.",
+        "invalid_city_at": "Hãy nhập tên thị trấn hoặc thành phố."
 }

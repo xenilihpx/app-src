@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "تائیشن انٹرنیشنل بینک",
         "bin_warning_bank_TBB": "تائیوان بزنس بینک",
         "bin_warning_bank_DOCOMO": "این ٹی ٹی ڈوکومو",
-        "bin_warning_note_JP": "نوٹ: {BANK} کارڈز فی الحال مسترد کیے جا رہے ہیں۔"
+        "bin_warning_note_JP": "نوٹ: {BANK} کارڈز فی الحال مسترد کیے جا رہے ہیں۔",
+        "invalid_street_at": "گلی اور گھر کا نمبر درج کریں۔",
+        "invalid_house_number_at": "براہ کرم گھر کا نمبر شامل کریں۔",
+        "invalid_zip_at": "چار ہندسوں پر مشتمل ڈاک کوڈ درج کریں۔",
+        "invalid_city_at": "قصبے یا شہر میں داخل ہوں۔"
 }

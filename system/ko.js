@@ -108,5 +108,9 @@ window.i18nData = {
     "bin_warning_bank_TAISHIN": "타이신 국제은행",
     "bin_warning_bank_TBB": "대만기업은행",
     "bin_warning_bank_DOCOMO": "NTT 도코모",
-    "bin_warning_note_JP": "참고: 현재 {BANK} 카드는 결제가 거부되고 있습니다."
+    "bin_warning_note_JP": "참고: 현재 {BANK} 카드는 결제가 거부되고 있습니다.",
+    "invalid_street_at": "거리명과 집 번호를 입력하세요.",
+    "invalid_house_number_at": "집 번호를 기재해 주세요.",
+    "invalid_zip_at": "4자리 우편번호를 입력하세요.",
+    "invalid_city_at": "마을이나 도시 이름을 입력하세요."
 };

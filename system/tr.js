@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Taishin Uluslararası Bankası",
         "bin_warning_bank_TBB": "Taiwan Business Bank",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Not: {BANK} kartları şu anda reddedilmektedir."
+        "bin_warning_note_JP": "Not: {BANK} kartları şu anda reddedilmektedir.",
+        "invalid_street_at": "Sokak adını ve ev numarasını girin.",
+        "invalid_house_number_at": "Lütfen ev numarasını ekleyin.",
+        "invalid_zip_at": "4 haneli bir posta kodu girin.",
+        "invalid_city_at": "Kasabayı veya şehri girin."
 }

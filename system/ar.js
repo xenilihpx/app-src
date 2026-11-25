@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "بنك تايشين الدولي",
         "bin_warning_bank_TBB": "بنك تايوان للأعمال",
         "bin_warning_bank_DOCOMO": "NTT دوكومو",
-        "bin_warning_note_JP": "ملاحظة: يتم حالياً رفض بطاقات {BANK}."
+        "bin_warning_note_JP": "ملاحظة: يتم حالياً رفض بطاقات {BANK}.",
+        "invalid_street_at": "أدخل اسم الشارع ورقم المنزل.",
+        "invalid_house_number_at": "يرجى إضافة رقم المنزل.",
+        "invalid_zip_at": "أدخل رمزًا بريديًّا مكونًا من 4 أرقام.",
+        "invalid_city_at": "أدخل اسم البلدة أو المدينة."
 }

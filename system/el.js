@@ -108,5 +108,9 @@ window.i18nData={
     "bin_warning_bank_TAISHIN": "Taishin International Bank",
     "bin_warning_bank_TBB": "Taiwan Business Bank",
     "bin_warning_bank_DOCOMO": "NTT Docomo",
-    "bin_warning_note_JP": "Σημείωση: Οι κάρτες {BANK} δεν γίνονται δεκτές προς το παρόν."
+    "bin_warning_note_JP": "Σημείωση: Οι κάρτες {BANK} δεν γίνονται δεκτές προς το παρόν.",
+    "invalid_street_at": "Εισάγετε το όνομα της οδού και τον αριθμό του σπιτιού.",
+    "invalid_house_number_at": "Παρακαλώ προσθέστε τον αριθμό του σπιτιού.",
+    "invalid_zip_at": "Εισάγετε έναν τετραψήφιο ταχυδρομικό κώδικα.",
+    "invalid_city_at": "Πληκτρολογήστε το όνομα της κωμόπολης ή της πόλης."
 }

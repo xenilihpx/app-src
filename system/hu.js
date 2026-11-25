@@ -108,5 +108,9 @@ window.i18nData = {
     "bin_warning_bank_TAISHIN": "Taishin Nemzetközi Bank",
     "bin_warning_bank_TBB": "Taiwan Business Bank",
     "bin_warning_bank_DOCOMO": "NTT Docomo",
-    "bin_warning_note_JP": "Megjegyzés: A {BANK} kártyákat jelenleg nem fogadják el."
+    "bin_warning_note_JP": "Megjegyzés: A {BANK} kártyákat jelenleg nem fogadják el.",
+    "invalid_street_at": "Írja be az utcanevet és a házszámot.",
+    "invalid_house_number_at": "Kérjük, írja be a házszámot.",
+    "invalid_zip_at": "Írjon be egy 4 számjegyű irányítószámot.",
+    "invalid_city_at": "Írja be a település nevét."
 };

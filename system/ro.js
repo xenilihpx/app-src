@@ -112,5 +112,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Banca Internațională Taishin",
         "bin_warning_bank_TBB": "Taiwan Business Bank",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Notă: În prezent, cardurile {BANK} sunt respinse."
+        "bin_warning_note_JP": "Notă: În prezent, cardurile {BANK} sunt respinse.",
+        "invalid_street_at": "Introduceți numele străzii și numărul casei.",
+        "invalid_house_number_at": "Vă rugăm să adăugați numărul casei.",
+        "invalid_zip_at": "Introduceți un cod poștal format din 4 cifre.",
+        "invalid_city_at": "Introduceți numele localității sau al orașului."
 }

@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Taishin International Bank",
         "bin_warning_bank_TBB": "Taiwan Business Bank",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Huomautus: {BANK} -kortteja ei tällä hetkellä hyväksytä."
+        "bin_warning_note_JP": "Huomautus: {BANK} -kortteja ei tällä hetkellä hyväksytä.",
+        "invalid_street_at": "Kirjoita kadunnimi ja talonumero.",
+        "invalid_house_number_at": "Lisää talon numero.",
+        "invalid_zip_at": "Syötä nelinumeroinen postinumero.",
+        "invalid_city_at": "Kirjoita kaupungin nimi."
 }

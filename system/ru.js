@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Международный банк «Тайшин»",
         "bin_warning_bank_TBB": "Тайваньский бизнес-банк",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Примечание: в настоящее время карты {BANK} не принимаются."
+        "bin_warning_note_JP": "Примечание: в настоящее время карты {BANK} не принимаются.",
+        "invalid_street_at": "Укажите название улицы и номер дома.",
+        "invalid_house_number_at": "Пожалуйста, укажите номер дома.",
+        "invalid_zip_at": "Введите 4-значный почтовый индекс.",
+        "invalid_city_at": "Укажите название населённого пункта."
 }

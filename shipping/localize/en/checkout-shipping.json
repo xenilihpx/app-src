@@ -620,5 +620,15 @@
     "tw_id_err_family_tw": "FamilyMart store number is 6 digits starting with 0.",
     "tw_id_err_hilife_tw": "Hi-Life store number is 4 digits.",
     "tw_mobile_err_tw": "Convenience store pickup with cash payment requires a mobile number. Please do not enter a landline number.",
-    "tw_mobile_err_len_tw": "Please enter a Taiwan mobile number, e.g. 0912 345 678 or 912 345 678."
+    "tw_mobile_err_len_tw": "Please enter a Taiwan mobile number, e.g. 0912 345 678 or 912 345 678.",
+    "street_house_no_at": "Street and house number",
+    "p_street_house_no_at": "e.g. Mariahilfer Stra\u00dfe 12",
+    "house_number_hint_at": "Please add the house number. e.g. Mariahilfer Stra\u00dfe 12",
+    "unit_at": "Staircase \/ floor \/ door",
+    "optional_at": "(optional)",
+    "p_unit_at": "e.g. Stiege 2, 3. Stock, T\u00fcr 14",
+    "postal_code_at": "Postal code",
+    "p_postal_code_at": "e.g. 1070",
+    "town_city_at": "Town \/ city",
+    "p_town_city_at": "e.g. Wien"
 }

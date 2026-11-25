@@ -108,5 +108,9 @@ window.i18nData = {
     "bin_warning_bank_TAISHIN": "ธนาคารไทชิน อินเตอร์เนชันแนล",
     "bin_warning_bank_TBB": "ธนาคารไต้หวันบิสซิเนส",
     "bin_warning_bank_DOCOMO": "NTT Docomo",
-    "bin_warning_note_JP": "หมายเหตุ: บัตร {BANK} กำลังถูกปฏิเสธการใช้ในขณะนี้"
+    "bin_warning_note_JP": "หมายเหตุ: บัตร {BANK} กำลังถูกปฏิเสธการใช้ในขณะนี้",
+    "invalid_street_at": "กรอกชื่อถนนและหมายเลขบ้าน",
+    "invalid_house_number_at": "โปรดเพิ่มหมายเลขบ้านด้วยครับ",
+    "invalid_zip_at": "กรอกรหัสไปรษณีย์ 4 หลัก",
+    "invalid_city_at": "เข้าสู่เมืองหรือเมืองใหญ่"
 }

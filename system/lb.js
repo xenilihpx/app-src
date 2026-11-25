@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Taishin International Bank",
         "bin_warning_bank_TBB": "Taiwan Business Bank",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Hinweis: {BANK}-Kaarten ginn de Moment ofgewise."
+        "bin_warning_note_JP": "Hinweis: {BANK}-Kaarten ginn de Moment ofgewise.",
+        "invalid_street_at": "Gitt d'Strooss- a Hausnummer an.",
+        "invalid_house_number_at": "W.e.g. füügt d'Hausnummer derbäi.",
+        "invalid_zip_at": "Gitt e viersifrege Postleitzuel an.",
+        "invalid_city_at": "Gitt an d'Stad oder an d'Gemeng."
 }

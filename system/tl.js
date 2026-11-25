@@ -108,5 +108,9 @@ window.i18nData = {
     "bin_warning_bank_TAISHIN": "Taishin Internasyonal na Bangko",
     "bin_warning_bank_TBB": "Taiwan Business Bank",
     "bin_warning_bank_DOCOMO": "NTT Docomo",
-    "bin_warning_note_JP": "Paalala: Ang mga {BANK} card ay kasalukuyang tinatanggihan."
+    "bin_warning_note_JP": "Paalala: Ang mga {BANK} card ay kasalukuyang tinatanggihan.",
+    "invalid_street_at": "Ipasok ang numero ng kalye at bahay.",
+    "invalid_house_number_at": "Mangyaring idagdag ang numero ng bahay.",
+    "invalid_zip_at": "Ipasok ang apat na digit na postal code.",
+    "invalid_city_at": "Pumasok sa bayan o lungsod."
 };

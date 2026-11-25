@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "Taishin International Bank",
         "bin_warning_bank_TBB": "Taiwan Business Bank",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "Obs! {BANK}s kort avvisas för närvarande."
+        "bin_warning_note_JP": "Obs! {BANK}s kort avvisas för närvarande.",
+        "invalid_street_at": "Ange gatuadress och husnummer.",
+        "invalid_house_number_at": "Vänligen ange husnumret.",
+        "invalid_zip_at": "Ange ett fyrsiffrigt postnummer.",
+        "invalid_city_at": "Ange ort eller stad."
 }

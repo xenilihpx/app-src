@@ -108,5 +108,9 @@ window.i18nData={
         "bin_warning_bank_TAISHIN": "泰信国际银行",
         "bin_warning_bank_TBB": "台湾企业银行",
         "bin_warning_bank_DOCOMO": "NTT Docomo",
-        "bin_warning_note_JP": "注意：目前{BANK}的银行卡无法使用。"
+        "bin_warning_note_JP": "注意：目前{BANK}的银行卡无法使用。",
+        "invalid_street_at": "请输入街道名称和门牌号。",
+        "invalid_house_number_at": "请填写门牌号。",
+        "invalid_zip_at": "请输入4位数的邮政编码。",
+        "invalid_city_at": "输入城镇或城市名称。"
 }
