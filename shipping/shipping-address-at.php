@@ -39,13 +39,13 @@ $country="at";
 
     <!-- PLZ (1/3) + Ort (2/3) on one row -->
     <div class="row align-items-start at-zip-city-row">
-        <div class="col-4">
+        <div class="col-5">
             <div class="mb-3">
                 <label class="p cart-input-label" for="fields_zip"><?= $collector_sh->translate("postal_code_".$country, "Postal code") ?></label>
                 <input id="fields_zip" name="zip" class="cart-input p" value="" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="postal-code" placeholder="<?= $collector_sh->translate("p_postal_code_".$country, "e.g. 1070") ?>" required="required">
             </div>
         </div>
-        <div class="col-8">
+        <div class="col-7">
             <div class="mb-3">
                 <label class="p cart-input-label" for="fields_city"><?= $collector_sh->translate("town_city_".$country, "Town / city") ?></label>
                 <input id="fields_city" name="city" class="cart-input p" value="" type="text" autocomplete="address-level2" placeholder="<?= $collector_sh->translate("p_town_city_".$country, "e.g. Wien") ?>" required="required">
