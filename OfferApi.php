@@ -229,6 +229,16 @@ class OfferApi extends KonnektiveApi {
         
     }
 
+    public function haveAlternativePayment($country){
+        switch($country){
+            case "Austria":
+            case "Poland":
+                return true;
+            default:
+                return false;
+        }
+    }
+
     public function stichoza_google_translate($text){
 
         $tr = new GoogleTranslate($this->targetLanguage); 
