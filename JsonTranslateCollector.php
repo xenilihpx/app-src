@@ -139,7 +139,25 @@ class JsonCollector {
     }
 
 
+    // Placeholders such as {{website}} are swapped at render time
+    // (replacePlaceholders()), so DeepL must never translate them. They're
+    // wrapped in the <nt> ignore tag for the request, with a marker
+    // attribute so only the wrappers added here get stripped afterwards.
+    private const PLACEHOLDER_PATTERN = '/\{\{\s*[^{}]+?\s*\}\}/';
+    private const PLACEHOLDER_WRAP_OPEN = '<nt data-ph="1">';
+
+    private function protectPlaceholders(string $text): string {
+        return preg_replace(self::PLACEHOLDER_PATTERN, self::PLACEHOLDER_WRAP_OPEN . '$0</nt>', $text);
+    }
+
+    private function restorePlaceholders(string $text): string {
+        return preg_replace('/<nt\s+data-ph=["\']1["\']\s*>(.*?)<\/nt>/s', '$1', $text);
+    }
+
     private function deepLTranslation(string $text, string $targetLanguage){
+        $sourceText = $text;
+        $text = $this->protectPlaceholders($text);
+
         // Map language codes to DeepL supported codes
         $deepLLanguageMap = [
             'pt-br' => 'pt-BR',    // Portuguese (Brazil)
@@ -170,7 +188,7 @@ class JsonCollector {
                 $deeplLang,
                 $translateSettings
             );
-            return $result->text;
+            return $this->restorePlaceholders($result->text);
         } catch (\Throwable $e) {
              error_log("DeepL translation failed for target language '{$targetLanguage}' ({$deeplLang}): " . $e->getMessage());
 
@@ -184,7 +202,7 @@ class JsonCollector {
                         $deeplLang,
                         $translateSettings
                     );
-                    return $result->text;
+                    return $this->restorePlaceholders($result->text);
                 } catch (\Throwable $e2) {
                     error_log("DeepL retry without glossary also failed for target language '{$targetLanguage}' ({$deeplLang}): " . $e2->getMessage());
                     // Fall back to the untranslated source text so one bad language pair
@@ -194,12 +212,12 @@ class JsonCollector {
                     // the developer to translate it manually.
                     $this->untranslatedItems[] = [
                         'targetLanguage' => $targetLanguage,
-                        'text' => $text,
+                        'text' => $sourceText,
                         'reason' => $e->getMessage(),
                     ];
                 }
-            }           
-            return $text;
+            }
+            return $sourceText;
         }
     }
 
