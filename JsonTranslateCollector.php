@@ -105,14 +105,37 @@ class JsonCollector {
         }
         $searchValue=$this->searchTranslateKey($name, $namespace);
         if( $searchValue!=""){
-            return $searchValue;
+            return $this->replacePlaceholders($searchValue);
         }else{
 
             // Trim the text and add with incremental key
             //$translatedText=$this->deepLTranslation(trim($text));
+            // Stored with the raw {{website}} placeholder so the saved JSON stays
+            // domain-agnostic; it's only swapped for the live host on output.
             $this->data[$namespace][$name] = trim($text);
-            return trim($text);
+            return $this->replacePlaceholders(trim($text));
         }
+    }
+
+    // Swaps {{website}} for the domain the page is being served from
+    // (e.g. melara-apex.com or www.melara-apex.com).
+    private function replacePlaceholders(string $text): string {
+        if (strpos($text, '{{website}}') === false) {
+            return $text;
+        }
+        return str_replace('{{website}}', $this->getWebsiteDomain(), $text);
+    }
+
+    private function getWebsiteDomain(): string {
+        $host = $_SERVER['HTTP_HOST'] ?? $_SERVER['SERVER_NAME'] ?? '';
+        // Drop any :port suffix and lowercase it.
+        $host = strtolower(preg_replace('/:\d+$/', '', trim($host)));
+        // HTTP_HOST is client-supplied and the translated text is echoed as raw
+        // HTML, so only allow characters that are valid in a hostname.
+        if (!preg_match('/^[a-z0-9.-]+$/', $host)) {
+            return '';
+        }
+        return $host;
     }
 
 
