@@ -655,5 +655,15 @@
     "state_uk": "\u00c1llam\/tartom\u00e1ny",
     "p_state_uk": "\u00c1llam \/ tartom\u00e1ny kiv\u00e1laszt\u00e1sa",
     "zip_uk": "Ir\u00e1ny\u00edt\u00f3sz\u00e1m",
-    "p_zip_uk": "Ir\u00e1ny\u00edt\u00f3sz\u00e1m"
+    "p_zip_uk": "Ir\u00e1ny\u00edt\u00f3sz\u00e1m",
+    "street_house_no_be": "Utca \u00e9s h\u00e1zsz\u00e1m",
+    "p_street_house_no_be": "pl. Kerkstraat 12",
+    "house_number_hint_be": "K\u00e9rj\u00fck, adja meg a h\u00e1zsz\u00e1mot! Pl.: Kerkstraat 12",
+    "box_number_be": "Postal\u00e1da sz\u00e1ma",
+    "optional_be": "(opcion\u00e1lis)",
+    "p_box_number_be": "pl. bus 3",
+    "postal_code_be": "Ir\u00e1ny\u00edt\u00f3sz\u00e1m",
+    "p_postal_code_be": "pl. 2000",
+    "city_commune_be": "V\u00e1ros \/ telep\u00fcl\u00e9s",
+    "p_city_commune_be": "pl. Antwerpen"
 }

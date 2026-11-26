@@ -558,5 +558,15 @@
     "state_uk": "State\/Province",
     "p_state_uk": "Select State \/ Province",
     "zip_uk": "Zip \/ Postal Code",
-    "p_zip_uk": "Zip\/Postal Code"
+    "p_zip_uk": "Zip\/Postal Code",
+    "street_house_no_be": "Street and house number",
+    "p_street_house_no_be": "e.g. Kerkstraat 12",
+    "house_number_hint_be": "Please add the house number. e.g. Kerkstraat 12",
+    "box_number_be": "Box number",
+    "optional_be": "(optional)",
+    "p_box_number_be": "e.g. bus 3",
+    "postal_code_be": "Postal code",
+    "p_postal_code_be": "e.g. 2000",
+    "city_commune_be": "City \/ commune",
+    "p_city_commune_be": "e.g. Antwerpen"
 }

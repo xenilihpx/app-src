@@ -626,5 +626,15 @@
     "state_uk": "Delstat\/Provins",
     "p_state_uk": "Velg delstat \/ provins",
     "zip_uk": "Postnummer",
-    "p_zip_uk": "Postnummer"
+    "p_zip_uk": "Postnummer",
+    "street_house_no_be": "Gate og husnummer",
+    "p_street_house_no_be": "f.eks. Kerkstraat 12",
+    "house_number_hint_be": "Vennligst oppgi husnummeret, f.eks. Kerkstraat 12",
+    "box_number_be": "Postkassenummer",
+    "optional_be": "(valgfritt)",
+    "p_box_number_be": "f.eks. bus 3",
+    "postal_code_be": "Postnummer",
+    "p_postal_code_be": "f.eks. 2000",
+    "city_commune_be": "By \/ kommune",
+    "p_city_commune_be": "f.eks. Antwerpen"
 }

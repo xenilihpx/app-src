@@ -116,5 +116,9 @@ window.i18nData={
         "invalid_street_pl": "Kirjoita kadunnimi ja talonumero.",
         "invalid_house_number_pl": "Lisää talon numero.",
         "invalid_zip_pl": "Syötä postinumero muodossa 00-000.",
-        "invalid_city_pl": "Kirjoita kaupungin nimi."
+        "invalid_city_pl": "Kirjoita kaupungin nimi.",
+        "invalid_street_be": "Kirjoita kadunnimi ja talonumero.",
+        "invalid_house_number_be": "Lisää talon numero.",
+        "invalid_zip_be": "Syötä nelinumeroinen postinumero.",
+        "invalid_city_be": "Kirjoita kaupungin tai kunnan nimi."
 }

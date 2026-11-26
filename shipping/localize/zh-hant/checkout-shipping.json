@@ -655,5 +655,15 @@
     "state_uk": "\u5dde\uff0f\u7701",
     "p_state_uk": "\u9078\u64c7\u5dde\uff0f\u7701",
     "zip_uk": "\u90f5\u905e\u5340\u865f",
-    "p_zip_uk": "\u90f5\u905e\u5340\u865f"
+    "p_zip_uk": "\u90f5\u905e\u5340\u865f",
+    "street_house_no_be": "\u8857\u9053\u540d\u7a31\u8207\u9580\u724c\u865f\u78bc",
+    "p_street_house_no_be": "\u4f8b\u5982\uff1aKerkstraat 12",
+    "house_number_hint_be": "\u8acb\u586b\u5beb\u9580\u724c\u865f\u78bc\u3002\u4f8b\u5982\uff1aKerkstraat 12",
+    "box_number_be": "\u4fe1\u7bb1\u865f\u78bc",
+    "optional_be": "(\u53ef\u9078)",
+    "p_box_number_be": "\u4f8b\u5982\uff1abus 3",
+    "postal_code_be": "\u90f5\u905e\u5340\u865f",
+    "p_postal_code_be": "\u4f8b\u5982 2000",
+    "city_commune_be": "\u57ce\u5e02\uff0f\u5e02\u93ae",
+    "p_city_commune_be": "\u4f8b\u5982\uff1aAntwerpen"
 }

@@ -655,5 +655,15 @@
     "state_uk": "Osavaltio\/maakunta",
     "p_state_uk": "Valitse osavaltio \/ maakunta",
     "zip_uk": "Postinumero",
-    "p_zip_uk": "Postinumero"
+    "p_zip_uk": "Postinumero",
+    "street_house_no_be": "Katu ja talonumero",
+    "p_street_house_no_be": "esim. Kerkstraat 12",
+    "house_number_hint_be": "Lis\u00e4\u00e4 talonumero. Esim. Kerkstraat 12",
+    "box_number_be": "Postilaatikon numero",
+    "optional_be": "(valinnainen)",
+    "p_box_number_be": "esim. bus 3",
+    "postal_code_be": "Postinumero",
+    "p_postal_code_be": "esim. 2000",
+    "city_commune_be": "Kaupunki \/ kunta",
+    "p_city_commune_be": "esim. Antwerpen"
 }

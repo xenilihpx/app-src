@@ -555,5 +555,15 @@
     "p_zip_vn": "Po\u0161tanski broj (opciono)",
     "invalid_province_vn": "Izaberite provinciju ili grad.",
     "invalid_ward_vn": "Izaberite kvart ili op\u0161tinu.",
-    "invalid_address_1_vn": "Unesite svoju adresu."
+    "invalid_address_1_vn": "Unesite svoju adresu.",
+    "street_house_no_be": "Ulica i ku\u0107ni broj",
+    "p_street_house_no_be": "npr. Kerkstraat 12",
+    "house_number_hint_be": "Molimo dodajte ku\u0107ni broj, npr. Kerkstraat 12",
+    "box_number_be": "Broj po\u0161tanskog sandu\u010deta",
+    "optional_be": "(opciono)",
+    "p_box_number_be": "npr. bus 3",
+    "postal_code_be": "Po\u0161tanski broj",
+    "p_postal_code_be": "npr. 2000",
+    "city_commune_be": "Grad \/ op\u0161tina",
+    "p_city_commune_be": "npr. Antwerpen"
 }

@@ -655,5 +655,15 @@
     "state_uk": "\u5dde\uff0f\u770c",
     "p_state_uk": "\u5dde\uff0f\u770c\u3092\u9078\u629e\u3057\u3066\u304f\u3060\u3055\u3044",
     "zip_uk": "\u90f5\u4fbf\u756a\u53f7",
-    "p_zip_uk": "\u90f5\u4fbf\u756a\u53f7"
+    "p_zip_uk": "\u90f5\u4fbf\u756a\u53f7",
+    "street_house_no_be": "\u901a\u308a\u540d\u3068\u756a\u5730",
+    "p_street_house_no_be": "\u4f8b\uff1aKerkstraat 12",
+    "house_number_hint_be": "\u756a\u5730\u3092\u8ffd\u52a0\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u4f8b\uff1aKerkstraat 12",
+    "box_number_be": "\u30dc\u30c3\u30af\u30b9\u756a\u53f7",
+    "optional_be": "\uff08\u4efb\u610f\uff09",
+    "p_box_number_be": "\u4f8b\uff1abus 3",
+    "postal_code_be": "\u90f5\u4fbf\u756a\u53f7",
+    "p_postal_code_be": "\u4f8b\uff1a2000",
+    "city_commune_be": "\u5e02\uff0f\u81ea\u6cbb\u4f53",
+    "p_city_commune_be": "\u4f8b\uff1aAntwerpen"
 }

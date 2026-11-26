@@ -655,5 +655,15 @@
     "state_uk": "St\u00e1t\/provincie",
     "p_state_uk": "Vyberte st\u00e1t \/ provincii",
     "zip_uk": "PS\u010c",
-    "p_zip_uk": "PS\u010c"
+    "p_zip_uk": "PS\u010c",
+    "street_house_no_be": "Ulice a \u010d\u00edslo domu",
+    "p_street_house_no_be": "nap\u0159. Kerkstraat 12",
+    "house_number_hint_be": "Uve\u010fte pros\u00edm \u010d\u00edslo domu. Nap\u0159. Kerkstraat 12",
+    "box_number_be": "\u010c\u00edslo schr\u00e1nky",
+    "optional_be": "(voliteln\u00e9)",
+    "p_box_number_be": "nap\u0159. bus 3",
+    "postal_code_be": "PS\u010c",
+    "p_postal_code_be": "nap\u0159. 2000",
+    "city_commune_be": "M\u011bsto \/ obec",
+    "p_city_commune_be": "nap\u0159. Antwerpen"
 }

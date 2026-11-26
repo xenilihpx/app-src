@@ -655,5 +655,15 @@
     "state_uk": "Eyalet\/\u0130l",
     "p_state_uk": "Eyalet \/ \u0130l Se\u00e7in",
     "zip_uk": "Posta Kodu",
-    "p_zip_uk": "Posta Kodu"
+    "p_zip_uk": "Posta Kodu",
+    "street_house_no_be": "Sokak ad\u0131 ve ev numaras\u0131",
+    "p_street_house_no_be": "\u00f6rn. Kerkstraat 12",
+    "house_number_hint_be": "L\u00fctfen ev numaras\u0131n\u0131 ekleyin. \u00d6rne\u011fin: Kerkstraat 12",
+    "box_number_be": "Posta kutusu numaras\u0131",
+    "optional_be": "(iste\u011fe ba\u011fl\u0131)",
+    "p_box_number_be": "\u00f6rn. bus 3",
+    "postal_code_be": "Posta kodu",
+    "p_postal_code_be": "\u00f6rn. 2000",
+    "city_commune_be": "\u015eehir \/ belediye",
+    "p_city_commune_be": "\u00f6rn. Antwerpen"
 }

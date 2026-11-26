@@ -233,6 +233,7 @@ class OfferApi extends KonnektiveApi {
         switch($country){
             case "Austria":
             case "Poland":
+            case "Belgium":
                 return true;
             default:
                 return false;

@@ -655,5 +655,15 @@
     "state_uk": "Estado\/Lalawigan",
     "p_state_uk": "Piliin ang Estado \/ Lalawigan",
     "zip_uk": "Zip \/ Kodigo Postal",
-    "p_zip_uk": "Zip\/Kodigo Postal"
+    "p_zip_uk": "Zip\/Kodigo Postal",
+    "street_house_no_be": "Kalye at numero ng bahay",
+    "p_street_house_no_be": "hal. Kerkstraat 12",
+    "house_number_hint_be": "Mangyaring idagdag ang numero ng bahay. Halimbawa: Kerkstraat 12",
+    "box_number_be": "Numero ng kahon",
+    "optional_be": "(opsyonal)",
+    "p_box_number_be": "hal. bus 3",
+    "postal_code_be": "Kodigo ng koreo",
+    "p_postal_code_be": "hal. 2000",
+    "city_commune_be": "Lungsod \/ munisipyo",
+    "p_city_commune_be": "hal. Antwerpen"
 }

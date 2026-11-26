@@ -615,5 +615,15 @@
     "p_address_2_new_vn": "t.ex. Block A, l\u00e4genhet 12.05",
     "invalid_province_vn": "V\u00e4lj en provins eller stad.",
     "invalid_ward_vn": "V\u00e4lj en stadsdel eller kommun.",
-    "invalid_address_1_vn": "Ange din adress."
+    "invalid_address_1_vn": "Ange din adress.",
+    "street_house_no_be": "Gatuadress och husnummer",
+    "p_street_house_no_be": "t.ex. Kerkstraat 12",
+    "house_number_hint_be": "Ange husnumret. T.ex. Kerkstraat 12",
+    "box_number_be": "Brevl\u00e5denummer",
+    "optional_be": "(valfritt)",
+    "p_box_number_be": "t.ex. bus 3",
+    "postal_code_be": "Postnummer",
+    "p_postal_code_be": "t.ex. 2000",
+    "city_commune_be": "Stad \/ kommun",
+    "p_city_commune_be": "t.ex. Antwerpen"
 }

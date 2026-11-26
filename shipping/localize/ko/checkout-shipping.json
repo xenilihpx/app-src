@@ -655,5 +655,15 @@
     "state_uk": "\uc8fc\/\ub3c4",
     "p_state_uk": "\uc8fc\/\ub3c4 \uc120\ud0dd",
     "zip_uk": "\uc6b0\ud3b8\ubc88\ud638",
-    "p_zip_uk": "\uc6b0\ud3b8\ubc88\ud638"
+    "p_zip_uk": "\uc6b0\ud3b8\ubc88\ud638",
+    "street_house_no_be": "\uac70\ub9ac\uba85 \ubc0f \uc9d1 \ubc88\ud638",
+    "p_street_house_no_be": "\uc608: Kerkstraat 12",
+    "house_number_hint_be": "\uc9d1 \ubc88\ud638\ub97c \ucd94\uac00\ud574 \uc8fc\uc138\uc694. \uc608: Kerkstraat 12",
+    "box_number_be": "\uc6b0\ud3b8\ud568 \ubc88\ud638",
+    "optional_be": "(\uc120\ud0dd \uc0ac\ud56d)",
+    "p_box_number_be": "\uc608: bus 3",
+    "postal_code_be": "\uc6b0\ud3b8\ubc88\ud638",
+    "p_postal_code_be": "\uc608: 2000",
+    "city_commune_be": "\ub3c4\uc2dc \/ \uc9c0\uc790\uccb4",
+    "p_city_commune_be": "\uc608: Antwerpen"
 }

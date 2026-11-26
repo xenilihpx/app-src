@@ -655,5 +655,15 @@
     "state_uk": "Stat\/Provincie",
     "p_state_uk": "Selecta\u021bi statul \/ provincia",
     "zip_uk": "Cod po\u0219tal",
-    "p_zip_uk": "Cod po\u0219tal"
+    "p_zip_uk": "Cod po\u0219tal",
+    "street_house_no_be": "Strada \u0219i num\u0103rul casei",
+    "p_street_house_no_be": "de exemplu, Kerkstraat 12",
+    "house_number_hint_be": "V\u0103 rug\u0103m s\u0103 ad\u0103uga\u021bi num\u0103rul casei. De exemplu: Kerkstraat 12",
+    "box_number_be": "Num\u0103r cutie po\u0219tal\u0103",
+    "optional_be": "(op\u021bional)",
+    "p_box_number_be": "de exemplu, bus 3",
+    "postal_code_be": "Cod po\u0219tal",
+    "p_postal_code_be": "de exemplu, 2000",
+    "city_commune_be": "Ora\u0219 \/ comun\u0103",
+    "p_city_commune_be": "de exemplu, Antwerpen"
 }

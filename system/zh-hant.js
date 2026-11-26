@@ -116,5 +116,9 @@ window.i18nData={
         "invalid_street_pl": "請輸入街道名稱及門牌號碼。",
         "invalid_house_number_pl": "請填寫門牌號碼。",
         "invalid_zip_pl": "請以 00-000 的格式輸入郵遞區號。",
-        "invalid_city_pl": "請輸入城鎮或城市名稱。"
+        "invalid_city_pl": "請輸入城鎮或城市名稱。",
+        "invalid_street_be": "請輸入街道名稱及門牌號碼。",
+        "invalid_house_number_be": "請填寫門牌號碼。",
+        "invalid_zip_be": "請輸入 4 位數的郵遞區號。",
+        "invalid_city_be": "請輸入城市或市鎮名稱。"
 }

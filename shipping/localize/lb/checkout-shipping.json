@@ -628,5 +628,15 @@
     "p_address_2_new_vn": "z. B. Block A, App. 12.05",
     "invalid_province_vn": "Wielt w.e.g. eng Prov\u00ebnz oder Stad aus.",
     "invalid_ward_vn": "Wielt w.e.g. e Quartier oder eng Gemeng aus.",
-    "invalid_address_1_vn": "Gitt w.e.g. \u00c4r Adress an."
+    "invalid_address_1_vn": "Gitt w.e.g. \u00c4r Adress an.",
+    "street_house_no_be": "Strooss an Hausnummer",
+    "p_street_house_no_be": "z. B. Kerkstraat 12",
+    "house_number_hint_be": "W.e.g. f\u00fc\u00fcgt d'Hausnummer derb\u00e4i. z. B. Kerkstraat 12",
+    "box_number_be": "Br\u00e9ifk\u00ebschtnummer",
+    "optional_be": "(optional)",
+    "p_box_number_be": "z. B. bus 3",
+    "postal_code_be": "Postalcode",
+    "p_postal_code_be": "z. B. 2000",
+    "city_commune_be": "Stad \/ Gemeng",
+    "p_city_commune_be": "z. B. Antwerpen"
 }

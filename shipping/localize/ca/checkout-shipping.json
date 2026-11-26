@@ -656,5 +656,15 @@
     "state_uk": "Estat\/Prov\u00edncia",
     "p_state_uk": "Seleccioneu estat \/ prov\u00edncia",
     "zip_uk": "Codi postal",
-    "p_zip_uk": "Codi postal"
+    "p_zip_uk": "Codi postal",
+    "street_house_no_be": "Carrer i n\u00famero de casa",
+    "p_street_house_no_be": "p. ex. Kerkstraat 12",
+    "house_number_hint_be": "Si us plau, afegiu el n\u00famero de casa. Per exemple: Kerkstraat 12",
+    "box_number_be": "N\u00famero de b\u00fastia",
+    "optional_be": "(opcional)",
+    "p_box_number_be": "p. ex. bus 3",
+    "postal_code_be": "Codi postal",
+    "p_postal_code_be": "p. ex. 2000",
+    "city_commune_be": "Ciutat \/ municipi",
+    "p_city_commune_be": "p. ex. Antwerpen"
 }

@@ -7,12 +7,12 @@ let postalField;
 let fieldsCity;
 
 // Countries (ISO codes, lowercase) where address autocomplete is enabled
-const AUTOCOMPLETE_COUNTRIES = ["us", "gr", "ch", "pt", "at", "pl"];
+const AUTOCOMPLETE_COUNTRIES = ["us", "gr", "ch", "pt", "at", "pl", "be"];
 
 // Countries whose street address reads "name then number" (e.g. "Bahnhofstrasse 12") instead of
 // this file's default "number then name" (e.g. "12 Main St") - only affects the order fillInAddress
 // builds address1Field.value in, nothing else.
-const STREET_NAME_FIRST_COUNTRIES = ["ch", "pt", "at", "pl"];
+const STREET_NAME_FIRST_COUNTRIES = ["ch", "pt", "at", "pl", "be"];
 
 // Separator between street name and number for STREET_NAME_FIRST_COUNTRIES (default: a space),
 // e.g. PT "Rua de Santa Catarina, 123".
@@ -21,7 +21,7 @@ const STREET_NUMBER_SEPARATOR = { pt: ", " };
 // Countries whose street name and district are taken in full (long_name) - Google's short_name
 // abbreviates PT streets ("R. de Santa Catarina"). For these, the locality also falls back to
 // postal_town, then administrative_area_level_2, then administrative_area_level_3 when empty.
-const LONG_NAME_COUNTRIES = ["pt", "at", "pl"];
+const LONG_NAME_COUNTRIES = ["pt", "at", "pl", "be"];
 
 // Use the selected country's ISO code (e.g. "US", "CA") to restrict results
 function getSelectedCountry() {

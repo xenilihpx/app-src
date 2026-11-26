@@ -656,5 +656,15 @@
     "state_uk": "Provinsi",
     "p_state_uk": "Pilih Provinsi",
     "zip_uk": "Kode Pos",
-    "p_zip_uk": "Kode Pos"
+    "p_zip_uk": "Kode Pos",
+    "street_house_no_be": "Nama jalan dan nomor rumah",
+    "p_street_house_no_be": "misalnya, Kerkstraat 12",
+    "house_number_hint_be": "Tolong cantumkan nomor rumah. Contoh: Kerkstraat 12",
+    "box_number_be": "Nomor kotak surat",
+    "optional_be": "(opsional)",
+    "p_box_number_be": "misalnya, bus 3",
+    "postal_code_be": "Kode pos",
+    "p_postal_code_be": "misalnya 2000",
+    "city_commune_be": "Kota \/ kotamadya",
+    "p_city_commune_be": "misalnya, Antwerpen"
 }

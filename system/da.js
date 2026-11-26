@@ -116,5 +116,9 @@ window.i18nData = {
     "invalid_street_pl": "Indtast gadenavn og husnummer.",
     "invalid_house_number_pl": "Angiv venligst husnummeret.",
     "invalid_zip_pl": "Indtast et postnummer i formatet 00-000.",
-    "invalid_city_pl": "Indtast byen."
+    "invalid_city_pl": "Indtast byen.",
+    "invalid_street_be": "Indtast gadenavn og husnummer.",
+    "invalid_house_number_be": "Angiv venligst husnummeret.",
+    "invalid_zip_be": "Indtast et 4-cifret postnummer.",
+    "invalid_city_be": "Indtast byen eller kommunen."
 };

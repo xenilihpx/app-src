@@ -655,5 +655,15 @@
     "state_uk": "Staat\/Provincie",
     "p_state_uk": "Selecteer staat \/ provincie",
     "zip_uk": "Postcode",
-    "p_zip_uk": "Postcode"
+    "p_zip_uk": "Postcode",
+    "street_house_no_be": "Straat en huisnummer",
+    "p_street_house_no_be": "bv. Kerkstraat 12",
+    "house_number_hint_be": "Vul het huisnummer aan. bv. Kerkstraat 12",
+    "box_number_be": "Bus",
+    "optional_be": "(optioneel)",
+    "p_box_number_be": "bv. bus 3",
+    "postal_code_be": "Postcode",
+    "p_postal_code_be": "bv. 2000",
+    "city_commune_be": "Gemeente",
+    "p_city_commune_be": "bv. Antwerpen"
 }

@@ -655,5 +655,15 @@
     "state_uk": "Ti\u1ec3u bang\/T\u1ec9nh",
     "p_state_uk": "Ch\u1ecdn Ti\u1ec3u bang \/ T\u1ec9nh",
     "zip_uk": "M\u00e3 b\u01b0u ch\u00ednh",
-    "p_zip_uk": "M\u00e3 b\u01b0u ch\u00ednh"
+    "p_zip_uk": "M\u00e3 b\u01b0u ch\u00ednh",
+    "street_house_no_be": "T\u00ean \u0111\u01b0\u1eddng v\u00e0 s\u1ed1 nh\u00e0",
+    "p_street_house_no_be": "V\u00ed d\u1ee5: Kerkstraat 12",
+    "house_number_hint_be": "Vui l\u00f2ng ghi th\u00eam s\u1ed1 nh\u00e0. V\u00ed d\u1ee5: Kerkstraat 12",
+    "box_number_be": "S\u1ed1 h\u1ed9p th\u01b0",
+    "optional_be": "(t\u00f9y ch\u1ecdn)",
+    "p_box_number_be": "V\u00ed d\u1ee5: bus 3",
+    "postal_code_be": "M\u00e3 b\u01b0u ch\u00ednh",
+    "p_postal_code_be": "V\u00ed d\u1ee5: 2000",
+    "city_commune_be": "Th\u00e0nh ph\u1ed1 \/ x\u00e3",
+    "p_city_commune_be": "V\u00ed d\u1ee5: Antwerpen"
 }

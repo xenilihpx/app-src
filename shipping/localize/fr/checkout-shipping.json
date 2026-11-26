@@ -656,5 +656,15 @@
     "state_uk": "\u00c9tat\/Province",
     "p_state_uk": "S\u00e9lectionnez un \u00c9tat \/ une province",
     "zip_uk": "Code postal",
-    "p_zip_uk": "Code postal"
+    "p_zip_uk": "Code postal",
+    "street_house_no_be": "Rue et num\u00e9ro",
+    "p_street_house_no_be": "p. ex. Rue Neuve 12",
+    "house_number_hint_be": "Ajoutez le num\u00e9ro de maison. p. ex. Rue Neuve 12",
+    "box_number_be": "Bo\u00eete",
+    "optional_be": "(facultatif)",
+    "p_box_number_be": "p. ex. bo\u00eete 3",
+    "postal_code_be": "Code postal",
+    "p_postal_code_be": "p. ex. 1000",
+    "city_commune_be": "Commune",
+    "p_city_commune_be": "p. ex. Namur"
 }
