@@ -665,5 +665,13 @@
     "postal_code_be": "Postinumero",
     "p_postal_code_be": "esim. 2000",
     "city_commune_be": "Kaupunki \/ kunta",
-    "p_city_commune_be": "esim. Antwerpen"
+    "p_city_commune_be": "esim. Antwerpen",
+    "street_address_fi": "Katuosoite",
+    "p_street_address_fi": "esim. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Lis\u00e4\u00e4 talon numero. esim. Mannerheimintie 12",
+    "apartment_hint_fi": "Lis\u00e4\u00e4 rappu ja asunnon numero, jos asut kerrostalossa. esim. Mannerheimintie 12 B 34",
+    "postal_code_fi": "Postinumero",
+    "p_postal_code_fi": "esim. 00100",
+    "city_fi": "Postitoimipaikka",
+    "p_city_fi": "esim. Helsinki"
 }

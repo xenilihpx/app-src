@@ -665,5 +665,13 @@
     "postal_code_be": "M\u00e3 b\u01b0u ch\u00ednh",
     "p_postal_code_be": "V\u00ed d\u1ee5: 2000",
     "city_commune_be": "Th\u00e0nh ph\u1ed1 \/ x\u00e3",
-    "p_city_commune_be": "V\u00ed d\u1ee5: Antwerpen"
+    "p_city_commune_be": "V\u00ed d\u1ee5: Antwerpen",
+    "street_address_fi": "T\u00ean \u0111\u01b0\u1eddng v\u00e0 s\u1ed1 nh\u00e0",
+    "p_street_address_fi": "V\u00ed d\u1ee5: Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Vui l\u00f2ng ghi th\u00eam s\u1ed1 nh\u00e0. V\u00ed d\u1ee5: Mannerheimintie 12",
+    "apartment_hint_fi": "N\u1ebfu b\u1ea1n s\u1ed1ng trong t\u00f2a nh\u00e0 chung c\u01b0, vui l\u00f2ng th\u00eam s\u1ed1 c\u1ea7u thang v\u00e0 s\u1ed1 c\u0103n h\u1ed9. V\u00ed d\u1ee5: Mannerheimintie 12 B 34",
+    "postal_code_fi": "M\u00e3 b\u01b0u ch\u00ednh",
+    "p_postal_code_fi": "V\u00ed d\u1ee5: 00100",
+    "city_fi": "Th\u1ecb tr\u1ea5n \/ th\u00e0nh ph\u1ed1",
+    "p_city_fi": "V\u00ed d\u1ee5: Helsinki"
 }

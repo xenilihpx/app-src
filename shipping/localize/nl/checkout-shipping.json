@@ -665,5 +665,13 @@
     "postal_code_be": "Postcode",
     "p_postal_code_be": "bv. 2000",
     "city_commune_be": "Gemeente",
-    "p_city_commune_be": "bv. Antwerpen"
+    "p_city_commune_be": "bv. Antwerpen",
+    "street_address_fi": "Straat en huisnummer",
+    "p_street_address_fi": "bijv. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Vermeld alstublieft het huisnummer. Bijvoorbeeld: Mannerheimintie 12",
+    "apartment_hint_fi": "Voeg het trappenhuis en het appartementnummer toe als u in een appartementengebouw woont. Bijvoorbeeld: Mannerheimintie 12 B 34",
+    "postal_code_fi": "Postcode",
+    "p_postal_code_fi": "bijv. 00100",
+    "city_fi": "Plaats \/ stad",
+    "p_city_fi": "bijv. Helsinki"
 }

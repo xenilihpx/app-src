@@ -120,5 +120,9 @@ window.i18nData={
         "invalid_street_be": "Introduza o nome da rua e o número da casa.",
         "invalid_house_number_be": "Por favor, indique o número da casa.",
         "invalid_zip_be": "Introduza um código postal de 4 dígitos.",
-        "invalid_city_be": "Introduza a cidade ou o município."
+        "invalid_city_be": "Introduza a cidade ou o município.",
+        "invalid_street_fi": "Introduza o nome da rua e o número da casa.",
+        "invalid_house_number_fi": "Por favor, indique o número da casa.",
+        "invalid_zip_fi": "Introduza um código postal de 5 dígitos.",
+        "invalid_city_fi": "Indique a localidade ou cidade."
 }

@@ -120,5 +120,9 @@ window.i18nData = {
     "invalid_street_be": "Írja be az utcanevet és a házszámot.",
     "invalid_house_number_be": "Kérjük, írja be a házszámot.",
     "invalid_zip_be": "Írjon be egy 4 számjegyű irányítószámot.",
-    "invalid_city_be": "Írja be a város vagy település nevét."
+    "invalid_city_be": "Írja be a város vagy település nevét.",
+    "invalid_street_fi": "Írja be az utcanevet és a házszámot.",
+    "invalid_house_number_fi": "Kérjük, írja be a házszámot.",
+    "invalid_zip_fi": "Írjon be egy 5 számjegyű irányítószámot.",
+    "invalid_city_fi": "Írja be a település nevét."
 };

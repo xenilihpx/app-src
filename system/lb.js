@@ -120,5 +120,9 @@ window.i18nData={
         "invalid_street_be": "Gitt d'Strooss- a Hausnummer an.",
         "invalid_house_number_be": "W.e.g. füügt d'Hausnummer derbäi.",
         "invalid_zip_be": "Gitt e viersifrege Postleitzuel an.",
-        "invalid_city_be": "Gitt d'Stad oder d'Gemeng an."
+        "invalid_city_be": "Gitt d'Stad oder d'Gemeng an.",
+        "invalid_street_fi": "Gitt d'Stroossadres an d'Hausnummer an.",
+        "invalid_house_number_fi": "W.e.g. füügt d'Hausnummer derbäi.",
+        "invalid_zip_fi": "Gitt e fënnefstellëge Postleitzuel an.",
+        "invalid_city_fi": "Gitt an d'Stad oder an d'Gemeng."
 }

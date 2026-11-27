@@ -665,5 +665,13 @@
     "postal_code_be": "Kodigo ng koreo",
     "p_postal_code_be": "hal. 2000",
     "city_commune_be": "Lungsod \/ munisipyo",
-    "p_city_commune_be": "hal. Antwerpen"
+    "p_city_commune_be": "hal. Antwerpen",
+    "street_address_fi": "Address ng kalye",
+    "p_street_address_fi": "hal. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Mangyaring idagdag ang numero ng bahay. Halimbawa: Mannerheimintie 12",
+    "apartment_hint_fi": "Idagdag ang hagdanan at numero ng apartment kung nakatira ka sa apartment building. Halimbawa: Mannerheimintie 12 B 34",
+    "postal_code_fi": "Kodigo ng koreo",
+    "p_postal_code_fi": "hal. 00100",
+    "city_fi": "Bayan \/ lungsod",
+    "p_city_fi": "hal. Helsinki"
 }

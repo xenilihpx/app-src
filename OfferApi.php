@@ -234,6 +234,7 @@ class OfferApi extends KonnektiveApi {
             case "Austria":
             case "Poland":
             case "Belgium":
+            case "Finland":
                 return true;
             default:
                 return false;

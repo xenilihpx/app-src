@@ -665,5 +665,13 @@
     "postal_code_be": "Cod po\u0219tal",
     "p_postal_code_be": "de exemplu, 2000",
     "city_commune_be": "Ora\u0219 \/ comun\u0103",
-    "p_city_commune_be": "de exemplu, Antwerpen"
+    "p_city_commune_be": "de exemplu, Antwerpen",
+    "street_address_fi": "Strada \u0219i num\u0103rul",
+    "p_street_address_fi": "de exemplu, Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "V\u0103 rug\u0103m s\u0103 ad\u0103uga\u021bi num\u0103rul casei. De exemplu: Mannerheimintie 12",
+    "apartment_hint_fi": "Ad\u0103uga\u021bi scara \u0219i num\u0103rul apartamentului dac\u0103 locui\u021bi \u00eentr-un bloc. De exemplu: Mannerheimintie 12 B 34",
+    "postal_code_fi": "Cod po\u0219tal",
+    "p_postal_code_fi": "de exemplu, 00100",
+    "city_fi": "Ora\u0219",
+    "p_city_fi": "de exemplu, Helsinki"
 }

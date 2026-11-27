@@ -665,5 +665,13 @@
     "postal_code_be": "\u90f5\u905e\u5340\u865f",
     "p_postal_code_be": "\u4f8b\u5982 2000",
     "city_commune_be": "\u57ce\u5e02\uff0f\u5e02\u93ae",
-    "p_city_commune_be": "\u4f8b\u5982\uff1aAntwerpen"
+    "p_city_commune_be": "\u4f8b\u5982\uff1aAntwerpen",
+    "street_address_fi": "\u8857\u9053\u5730\u5740",
+    "p_street_address_fi": "\u4f8b\u5982 Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "\u8acb\u586b\u5beb\u9580\u724c\u865f\u78bc\u3002\u4f8b\u5982\uff1aMannerheimintie 12",
+    "apartment_hint_fi": "\u5982\u679c\u60a8\u4f4f\u5728\u516c\u5bd3\u5927\u6a13\uff0c\u8acb\u88dc\u4e0a\u6a13\u68af\u9593\u4ee3\u865f\u548c\u516c\u5bd3\u865f\u78bc\u3002\u4f8b\u5982\uff1aMannerheimintie 12 B 34",
+    "postal_code_fi": "\u90f5\u905e\u5340\u865f",
+    "p_postal_code_fi": "\u4f8b\u5982 00100",
+    "city_fi": "\u57ce\u93ae\uff0f\u57ce\u5e02",
+    "p_city_fi": "\u4f8b\u5982\uff1a\u8d6b\u723e\u8f9b\u57fa"
 }

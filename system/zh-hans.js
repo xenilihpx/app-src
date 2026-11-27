@@ -120,5 +120,9 @@ window.i18nData={
         "invalid_street_be": "请输入街道名称和门牌号。",
         "invalid_house_number_be": "请填写门牌号。",
         "invalid_zip_be": "请输入4位数的邮政编码。",
-        "invalid_city_be": "请输入城市或市镇名称。"
+        "invalid_city_be": "请输入城市或市镇名称。",
+        "invalid_street_fi": "请输入街道地址和门牌号。",
+        "invalid_house_number_fi": "请填写门牌号。",
+        "invalid_zip_fi": "请输入5位数的邮政编码。",
+        "invalid_city_fi": "输入城镇或城市名称。"
 }

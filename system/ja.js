@@ -122,5 +122,9 @@ window.i18nData={
         "invalid_street_be": "通り名と番地を入力してください。",
         "invalid_house_number_be": "番地を記入してください。",
         "invalid_zip_be": "4桁の郵便番号を入力してください。",
-        "invalid_city_be": "都市またはコミューンを入力してください。"
+        "invalid_city_be": "都市またはコミューンを入力してください。",
+        "invalid_street_fi": "住所と番地を入力してください。",
+        "invalid_house_number_fi": "番地を記入してください。",
+        "invalid_zip_fi": "5桁の郵便番号を入力してください。",
+        "invalid_city_fi": "町や都市の名前を入力してください。"
 }

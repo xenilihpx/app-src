@@ -565,5 +565,13 @@
     "postal_code_be": "Po\u0161tanski broj",
     "p_postal_code_be": "npr. 2000",
     "city_commune_be": "Grad \/ op\u0161tina",
-    "p_city_commune_be": "npr. Antwerpen"
+    "p_city_commune_be": "npr. Antwerpen",
+    "street_address_fi": "Ulica i broj",
+    "p_street_address_fi": "npr. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Molimo dodajte broj ku\u0107e. Npr. Mannerheimintie 12",
+    "apartment_hint_fi": "Dodajte ulaz i broj stana ako \u017eivite u stambenoj zgradi. Npr. Mannerheimintie 12 B 34",
+    "postal_code_fi": "Po\u0161tanski broj",
+    "p_postal_code_fi": "npr. 00100",
+    "city_fi": "Grad",
+    "p_city_fi": "npr. Helsinki"
 }

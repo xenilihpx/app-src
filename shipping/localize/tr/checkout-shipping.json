@@ -665,5 +665,13 @@
     "postal_code_be": "Posta kodu",
     "p_postal_code_be": "\u00f6rn. 2000",
     "city_commune_be": "\u015eehir \/ belediye",
-    "p_city_commune_be": "\u00f6rn. Antwerpen"
+    "p_city_commune_be": "\u00f6rn. Antwerpen",
+    "street_address_fi": "Sokak adresi",
+    "p_street_address_fi": "\u00f6rn. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "L\u00fctfen ev numaras\u0131n\u0131 ekleyin. \u00d6rne\u011fin: Mannerheimintie 12",
+    "apartment_hint_fi": "Apartmanda oturuyorsan\u0131z merdiven giri\u015fini ve daire numaras\u0131n\u0131 ekleyin. \u00d6rne\u011fin: Mannerheimintie 12 B 34",
+    "postal_code_fi": "Posta kodu",
+    "p_postal_code_fi": "\u00f6rn. 00100",
+    "city_fi": "Kasaba \/ \u015fehir",
+    "p_city_fi": "\u00f6rn. Helsinki"
 }

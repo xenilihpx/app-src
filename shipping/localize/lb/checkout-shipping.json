@@ -638,5 +638,13 @@
     "postal_code_be": "Postalcode",
     "p_postal_code_be": "z. B. 2000",
     "city_commune_be": "Stad \/ Gemeng",
-    "p_city_commune_be": "z. B. Antwerpen"
+    "p_city_commune_be": "z. B. Antwerpen",
+    "street_address_fi": "Strooss an Hausnummer",
+    "p_street_address_fi": "z. B. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "W.e.g. f\u00fc\u00fcgt d'Hausnummer derb\u00e4i. z. B. Mannerheimintie 12",
+    "apartment_hint_fi": "F\u00fc\u00fcgt d'Trap an d'Appartementsnummer derb\u00e4i, wann Dir an engem Appartementshaus wunnt. z. B. Mannerheimintie 12 B 34",
+    "postal_code_fi": "Postalcode",
+    "p_postal_code_fi": "z. B. 00100",
+    "city_fi": "Uert \/ Stad",
+    "p_city_fi": "z. B. Helsinki"
 }

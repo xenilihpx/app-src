@@ -120,5 +120,9 @@ window.i18nData = {
     "invalid_street_be": "กรอกชื่อถนนและหมายเลขบ้าน",
     "invalid_house_number_be": "โปรดเพิ่มหมายเลขบ้านด้วยครับ",
     "invalid_zip_be": "กรอกรหัสไปรษณีย์ 4 หลัก",
-    "invalid_city_be": "กรอกชื่อเมืองหรือตำบล"
+    "invalid_city_be": "กรอกชื่อเมืองหรือตำบล",
+    "invalid_street_fi": "กรอกที่อยู่และหมายเลขบ้าน",
+    "invalid_house_number_fi": "โปรดเพิ่มหมายเลขบ้านด้วยครับ",
+    "invalid_zip_fi": "กรอกรหัสไปรษณีย์ 5 หลัก",
+    "invalid_city_fi": "เข้าสู่เมืองหรือเมืองใหญ่"
 }

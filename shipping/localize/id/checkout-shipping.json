@@ -666,5 +666,13 @@
     "postal_code_be": "Kode pos",
     "p_postal_code_be": "misalnya 2000",
     "city_commune_be": "Kota \/ kotamadya",
-    "p_city_commune_be": "misalnya, Antwerpen"
+    "p_city_commune_be": "misalnya, Antwerpen",
+    "street_address_fi": "Alamat jalan",
+    "p_street_address_fi": "misalnya Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Tolong cantumkan nomor rumah. Contoh: Mannerheimintie 12",
+    "apartment_hint_fi": "Tambahkan nomor tangga dan nomor apartemen jika Anda tinggal di gedung apartemen. Contoh: Mannerheimintie 12 B 34",
+    "postal_code_fi": "Kode pos",
+    "p_postal_code_fi": "misalnya 00100",
+    "city_fi": "Kota",
+    "p_city_fi": "misalnya Helsinki"
 }

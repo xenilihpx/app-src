@@ -120,5 +120,9 @@ window.i18nData={
         "invalid_street_be": "گلی اور گھر کا نمبر درج کریں۔",
         "invalid_house_number_be": "براہ کرم گھر کا نمبر شامل کریں۔",
         "invalid_zip_be": "چار ہندسوں پر مشتمل ڈاک کوڈ درج کریں۔",
-        "invalid_city_be": "شہر یا کمیون میں داخل ہوں۔"
+        "invalid_city_be": "شہر یا کمیون میں داخل ہوں۔",
+        "invalid_street_fi": "سڑک کا پتہ اور گھر کا نمبر درج کریں۔",
+        "invalid_house_number_fi": "براہ کرم گھر کا نمبر شامل کریں۔",
+        "invalid_zip_fi": "پانچ ہندسوں پر مشتمل ڈاک کوڈ درج کریں۔",
+        "invalid_city_fi": "قصبے یا شہر میں داخل ہوں۔"
 }

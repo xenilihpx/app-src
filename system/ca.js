@@ -120,5 +120,9 @@ window.i18nData={
     "invalid_street_be": "Introdueix el número de carrer i de casa.",
     "invalid_house_number_be": "Si us plau, afegiu el número de casa.",
     "invalid_zip_be": "Introdueix un codi postal de 4 dígits.",
-    "invalid_city_be": "Introdueix la ciutat o la comuna."
+    "invalid_city_be": "Introdueix la ciutat o la comuna.",
+    "invalid_street_fi": "Introdueix l'adreça del carrer i el número de casa.",
+    "invalid_house_number_fi": "Si us plau, afegiu el número de casa.",
+    "invalid_zip_fi": "Introdueix un codi postal de 5 dígits.",
+    "invalid_city_fi": "Entreu al poble o a la ciutat."
 }

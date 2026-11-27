@@ -665,5 +665,13 @@
     "postal_code_be": "Codice postale",
     "p_postal_code_be": "ad es. 2000",
     "city_commune_be": "Citt\u00e0 \/ comune",
-    "p_city_commune_be": "ad es. Antwerpen"
+    "p_city_commune_be": "ad es. Antwerpen",
+    "street_address_fi": "Indirizzo",
+    "p_street_address_fi": "ad es. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Si prega di indicare il numero civico. Ad esempio: Mannerheimintie 12",
+    "apartment_hint_fi": "Aggiungi la scala e il numero dell'appartamento se abiti in un condominio. Ad esempio: Mannerheimintie 12 B 34",
+    "postal_code_fi": "Codice postale",
+    "p_postal_code_fi": "ad es. 00100",
+    "city_fi": "Citt\u00e0",
+    "p_city_fi": "ad es. Helsinki"
 }

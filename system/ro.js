@@ -124,5 +124,9 @@ window.i18nData={
         "invalid_street_be": "Introduceți numele străzii și numărul casei.",
         "invalid_house_number_be": "Vă rugăm să adăugați numărul casei.",
         "invalid_zip_be": "Introduceți un cod poștal format din 4 cifre.",
-        "invalid_city_be": "Introduceți numele orașului sau al comunei."
+        "invalid_city_be": "Introduceți numele orașului sau al comunei.",
+        "invalid_street_fi": "Introduceți adresa și numărul casei.",
+        "invalid_house_number_fi": "Vă rugăm să adăugați numărul casei.",
+        "invalid_zip_fi": "Introduceți un cod poștal format din 5 cifre.",
+        "invalid_city_fi": "Introduceți numele localității sau al orașului."
 }

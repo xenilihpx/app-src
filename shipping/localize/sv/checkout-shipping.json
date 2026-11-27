@@ -625,5 +625,13 @@
     "postal_code_be": "Postnummer",
     "p_postal_code_be": "t.ex. 2000",
     "city_commune_be": "Stad \/ kommun",
-    "p_city_commune_be": "t.ex. Antwerpen"
+    "p_city_commune_be": "t.ex. Antwerpen",
+    "street_address_fi": "Gatuadress",
+    "p_street_address_fi": "t.ex. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Ange husnumret. T.ex. Mannerheimintie 12",
+    "apartment_hint_fi": "L\u00e4gg till trappuppg\u00e5ng och l\u00e4genhetsnummer om du bor i ett flerbostadshus. T.ex. Mannerheimintie 12 B 34",
+    "postal_code_fi": "Postnummer",
+    "p_postal_code_fi": "t.ex. 00100",
+    "city_fi": "Stad",
+    "p_city_fi": "t.ex. Helsinki"
 }

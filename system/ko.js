@@ -120,5 +120,9 @@ window.i18nData = {
     "invalid_street_be": "거리명과 집 번호를 입력하세요.",
     "invalid_house_number_be": "집 번호를 기재해 주세요.",
     "invalid_zip_be": "4자리 우편번호를 입력하세요.",
-    "invalid_city_be": "도시 또는 지방 자치체를 입력하세요."
+    "invalid_city_be": "도시 또는 지방 자치체를 입력하세요.",
+    "invalid_street_fi": "도로명과 집 번호를 입력하세요.",
+    "invalid_house_number_fi": "집 번호를 기재해 주세요.",
+    "invalid_zip_fi": "5자리 우편번호를 입력하세요.",
+    "invalid_city_fi": "마을이나 도시 이름을 입력하세요."
 };

@@ -665,5 +665,13 @@
     "postal_code_be": "PS\u010c",
     "p_postal_code_be": "nap\u0159. 2000",
     "city_commune_be": "M\u011bsto \/ obec",
-    "p_city_commune_be": "nap\u0159. Antwerpen"
+    "p_city_commune_be": "nap\u0159. Antwerpen",
+    "street_address_fi": "Ulice a \u010d\u00edslo domu",
+    "p_street_address_fi": "nap\u0159. Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Uve\u010fte pros\u00edm \u010d\u00edslo domu. Nap\u0159. Mannerheimintie 12",
+    "apartment_hint_fi": "Pokud bydl\u00edte v bytov\u00e9m dom\u011b, dopl\u0148te vchod a \u010d\u00edslo bytu. Nap\u0159. Mannerheimintie 12 B 34",
+    "postal_code_fi": "PS\u010c",
+    "p_postal_code_fi": "nap\u0159. 00100",
+    "city_fi": "M\u011bsto",
+    "p_city_fi": "nap\u0159. Helsinky"
 }

@@ -120,5 +120,9 @@ window.i18nData={
         "invalid_street_be": "Geben Sie die Straße und die Hausnummer ein.",
         "invalid_house_number_be": "Bitte geben Sie die Hausnummer an.",
         "invalid_zip_be": "Geben Sie eine vierstellige Postleitzahl ein.",
-        "invalid_city_be": "Geben Sie die Stadt oder Gemeinde ein."
+        "invalid_city_be": "Geben Sie die Stadt oder Gemeinde ein.",
+        "invalid_street_fi": "Geben Sie die Straße und die Hausnummer ein.",
+        "invalid_house_number_fi": "Bitte geben Sie die Hausnummer an.",
+        "invalid_zip_fi": "Geben Sie eine 5-stellige Postleitzahl ein.",
+        "invalid_city_fi": "Geben Sie den Ort oder die Stadt ein."
 }

@@ -665,5 +665,13 @@
     "postal_code_be": "\uc6b0\ud3b8\ubc88\ud638",
     "p_postal_code_be": "\uc608: 2000",
     "city_commune_be": "\ub3c4\uc2dc \/ \uc9c0\uc790\uccb4",
-    "p_city_commune_be": "\uc608: Antwerpen"
+    "p_city_commune_be": "\uc608: Antwerpen",
+    "street_address_fi": "\ub3c4\ub85c\uba85 \uc8fc\uc18c",
+    "p_street_address_fi": "\uc608: Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "\uc9d1 \ubc88\ud638\ub97c \ucd94\uac00\ud574 \uc8fc\uc138\uc694. \uc608: Mannerheimintie 12",
+    "apartment_hint_fi": "\uacf5\ub3d9 \uc8fc\ud0dd\uc5d0 \uac70\uc8fc\ud558\uc2dc\ub294 \uacbd\uc6b0 \uacc4\ub2e8 \uae30\ud638\uc640 \ud638\uc218\ub97c \ucd94\uac00\ud574 \uc8fc\uc138\uc694. \uc608: Mannerheimintie 12 B 34",
+    "postal_code_fi": "\uc6b0\ud3b8\ubc88\ud638",
+    "p_postal_code_fi": "\uc608: 00100",
+    "city_fi": "\ub9c8\uc744 \/ \ub3c4\uc2dc",
+    "p_city_fi": "\uc608: \ud5ec\uc2f1\ud0a4"
 }

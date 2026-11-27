@@ -120,5 +120,9 @@ window.i18nData = {
     "invalid_street_be": "Ipasok ang numero ng kalye at bahay.",
     "invalid_house_number_be": "Mangyaring idagdag ang numero ng bahay.",
     "invalid_zip_be": "Ipasok ang 4-na digit na postal code.",
-    "invalid_city_be": "Ipasok ang lungsod o komyun."
+    "invalid_city_be": "Ipasok ang lungsod o komyun.",
+    "invalid_street_fi": "Ipasok ang address ng kalye at numero ng bahay.",
+    "invalid_house_number_fi": "Mangyaring idagdag ang numero ng bahay.",
+    "invalid_zip_fi": "Ipasok ang limang-digit na postal code.",
+    "invalid_city_fi": "Pasok sa bayan o lungsod."
 };

@@ -7,12 +7,12 @@ let postalField;
 let fieldsCity;
 
 // Countries (ISO codes, lowercase) where address autocomplete is enabled
-const AUTOCOMPLETE_COUNTRIES = ["us", "gr", "ch", "pt", "at", "pl", "be"];
+const AUTOCOMPLETE_COUNTRIES = ["us", "gr", "ch", "pt", "at", "pl", "be", "fi"];
 
 // Countries whose street address reads "name then number" (e.g. "Bahnhofstrasse 12") instead of
 // this file's default "number then name" (e.g. "12 Main St") - only affects the order fillInAddress
 // builds address1Field.value in, nothing else.
-const STREET_NAME_FIRST_COUNTRIES = ["ch", "pt", "at", "pl", "be"];
+const STREET_NAME_FIRST_COUNTRIES = ["ch", "pt", "at", "pl", "be", "fi"];
 
 // Separator between street name and number for STREET_NAME_FIRST_COUNTRIES (default: a space),
 // e.g. PT "Rua de Santa Catarina, 123".
@@ -21,7 +21,7 @@ const STREET_NUMBER_SEPARATOR = { pt: ", " };
 // Countries whose street name and district are taken in full (long_name) - Google's short_name
 // abbreviates PT streets ("R. de Santa Catarina"). For these, the locality also falls back to
 // postal_town, then administrative_area_level_2, then administrative_area_level_3 when empty.
-const LONG_NAME_COUNTRIES = ["pt", "at", "pl", "be"];
+const LONG_NAME_COUNTRIES = ["pt", "at", "pl", "be", "fi"];
 
 // Use the selected country's ISO code (e.g. "US", "CA") to restrict results
 function getSelectedCountry() {
@@ -244,7 +244,8 @@ function fillInAddress() {
   // After filling the form with address components from the Autocomplete
   // prediction, set cursor focus on the second address line to encourage
   // entry of subpremise information such as apartment, unit, or floor number.
-  address2Field.focus();
+  // Some countries (e.g. FI) have no Address 2 field.
+  if (address2Field) address2Field.focus();
 
   // Lets a country's shipping partial react to the pick (e.g. PT shows a confirmation line or
   // opens manual mode when the result has no valid postal code/locality).

@@ -666,5 +666,13 @@
     "postal_code_be": "Code postal",
     "p_postal_code_be": "p. ex. 1000",
     "city_commune_be": "Commune",
-    "p_city_commune_be": "p. ex. Namur"
+    "p_city_commune_be": "p. ex. Namur",
+    "street_address_fi": "Adresse",
+    "p_street_address_fi": "par exemple : Mannerheimintie 12 B 34",
+    "house_number_hint_fi": "Veuillez indiquer le num\u00e9ro de la maison. Par exemple : Mannerheimintie 12",
+    "apartment_hint_fi": "Ajoutez la cage d'escalier et le num\u00e9ro d'appartement si vous habitez dans un immeuble. Par exemple : Mannerheimintie 12 B 34",
+    "postal_code_fi": "Code postal",
+    "p_postal_code_fi": "par exemple : 00100",
+    "city_fi": "Ville",
+    "p_city_fi": "par exemple : Helsinki"
 }

@@ -120,5 +120,9 @@ window.i18nData={
         "invalid_street_be": "Унесите број улице и кућни број.",
         "invalid_house_number_be": "Молимо додајте број куће.",
         "invalid_zip_be": "Унесите четвороцифрени поштански број.",
-        "invalid_city_be": "Унесите град или општину."
+        "invalid_city_be": "Унесите град или општину.",
+        "invalid_street_fi": "Унесите адресу улице и број куће.",
+        "invalid_house_number_fi": "Молимо додајте број куће.",
+        "invalid_zip_fi": "Унесите поштански број од пет цифара.",
+        "invalid_city_fi": "Уђите у град или општину."
 }
