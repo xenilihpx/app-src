@@ -674,7 +674,11 @@ class OfferApi extends KonnektiveApi {
     public function detectBrowserLanguage($available,$default='en')
     {  
         if (empty($_SERVER['HTTP_ACCEPT_LANGUAGE'])) {
-            return $default;
+            // Bots/crawlers (facebookexternalhit, curl, ...) send no Accept-Language.
+            // Still record the default, otherwise definedLanguages() looks up a null
+            // key and language-selector.php fatals with a TypeError (HTTP 500).
+            $this->browserLangDefault = (!isset($_SESSION['lang'])) ? $default : $_SESSION['lang'];
+            return $this->browserLangDefault;
         }
 
         $availableKeys = array_keys($available);
@@ -934,7 +938,7 @@ class OfferApi extends KonnektiveApi {
                     "languages" => $this->languages()
                 );
             }else{
-                $browserLangSelect=$this->browserLangDefault;
+                $browserLangSelect=$this->browserLangDefault ?? $this->targetLanguage;
                 return array(
                     "active" => (isset($_GET['lang'])) ? $_GET['lang'] : $browserLangSelect,
                     "active_lang" => (isset($_GET['lang']) && $this->languages()[$_GET['lang']]!=null) ? $this->languages()[$_GET['lang']]: $this->languages()[$browserLangSelect],
